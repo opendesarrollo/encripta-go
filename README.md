@@ -28,8 +28,14 @@ Encripta-Go organiza sus funcionalidades en paquetes independientes. Cada uno cu
 
 | Paquete | Descripción | Documentación |
 |---|---|---|
+| [`aes`](aes/) | Cifrado y descifrado autenticado de información mediante AES-256-GCM. | [Ver documentación](aes/README.md) |
 | [`aleatorio`](aleatorio/) | Generación de bytes aleatorios criptográficamente seguros mediante `crypto/rand`. | [Ver documentación](aleatorio/README.md) |
+| [`argon2`](argon2/) | Derivación de claves criptográficas a partir de contraseñas mediante Argon2id. | [Ver documentación](argon2/README.md) |
+| [`hkdf`](hkdf/) | Derivación de claves criptográficas a partir de material secreto mediante HKDF-SHA256. | [Ver documentación](hkdf/README.md) |
+| [`mlkem`](mlkem/) | Cifrado y descifrado mediante criptografía poscuántica, utilizando ML-KEM-768 y ML-KEM-1024 junto con AES-256-GCM. | [Ver documentación](mlkem/README.md) |
 | [`otp`](otp/) | Cifrado y descifrado de información mediante One-Time Pad y operaciones XOR. | [Ver documentación](otp/README.md) |
+| [`sha2`](sha2/) | Generación y verificación de hashes criptográficos mediante SHA-256. | [Ver documentación](sha2/README.md) |
+| [`x25519`](x25519/) | Cifrado y descifrado mediante acuerdo de claves X25519, HKDF-SHA256 y AES-256-GCM. | [Ver documentación](x25519/README.md) |
 
 ## 3. Instalación
 
