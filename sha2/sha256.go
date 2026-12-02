@@ -5,17 +5,6 @@ import (
 	"crypto/subtle"
 )
 
-// CalcularHashSHA256 recibe cualquier conjunto de bytes
-// y calcula su hash utilizando SHA-256.
-//
-// SHA-256 siempre produce:
-//     256 bits
-//
-// Como:
-//
-//     256 bits / 8 = 32 bytes
-//
-// esta función siempre devuelve exactamente 32 bytes.
 func CalcularHashSHA256(datos []byte) []byte {
 
 	// Calculamos el hash SHA-256 de los datos.
@@ -41,28 +30,7 @@ func CalcularHashSHA256(datos []byte) []byte {
 	return hashBytes
 }
 
-// VerificarHashSHA256 comprueba si unos datos corresponden
-// a un hash SHA-256 esperado.
-//
-// La lógica es:
-//
-//     datos
-//       ↓
-//     SHA-256
-//       ↓
-//     hash calculado
-//
-// después:
-//
-//     hash calculado
-//          ==
-//     hash esperado
-//
-// Si son iguales:
-//     return true
-//
-// Si son diferentes:
-//     return false
+
 func VerificarHashSHA256(datos []byte, hashEsperado []byte) bool {
 
 	// ============================================================
