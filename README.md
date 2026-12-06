@@ -57,8 +57,6 @@ La seguridad de una aplicación no depende únicamente de la biblioteca utilizad
 
 Cada paquete documenta sus propiedades criptográficas, requisitos y limitaciones.
 
-> **Importante:** el proyecto se encuentra en desarrollo y no cuenta con una auditoría de seguridad que avale su utilización para proteger información sensible en producción.
-
 ## 5. Ecosistema OpenDesarrollo
 
 Encripta-Go forma parte de [OpenDesarrollo](https://opendesarrollo.com/), una iniciativa de desarrollo y publicación de herramientas tecnológicas de código abierto.
